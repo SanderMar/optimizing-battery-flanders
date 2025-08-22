@@ -1,0 +1,71 @@
+Results:
+--- Results for steps: 50000 ---
+Total results:
+Avg:	146.51 ± 2.37;	Usage:  78.52; Capacity:  67.99
+Median:	146.71
+---------
+--- Results for steps: 100000 ---
+Total results:
+Avg:	145.12 ± 4.40;	Usage:  83.78; Capacity:  61.34
+Median:	145.64
+---------
+--- Results for steps: 150000 ---
+Total results:
+Avg:	144.49 ± 5.38;	Usage:  83.19; Capacity:  61.30
+Median:	142.53
+---------
+--- Results for steps: 200000 ---
+Total results:
+Avg:	140.86 ± 3.25;	Usage:  80.29; Capacity:  60.57
+Median:	140.54
+---------
+--- Results for steps: 250000 ---
+Total results:
+Avg:	141.34 ± 4.91;	Usage:  80.07; Capacity:  61.27
+Median:	141.45
+---------
+--- Results for steps: 500000 ---
+Total results:
+Avg:	136.22 ± 4.70;	Usage:  75.28; Capacity:  60.94
+Median:	136.64
+---------
+--- Results for steps: 750000 ---
+Total results:
+Avg:	137.39 ± 5.85;	Usage:  73.88; Capacity:  63.51
+Median:	137.53
+---------
+--- Results for steps: 1000000 ---
+Total results:
+Avg:	139.48 ± 3.53;	Usage:  75.37; Capacity:  64.12
+Median:	140.52
+---------
+--- Results for steps: 1250000 ---
+Total results:
+Avg:	138.04 ± 2.94;	Usage:  74.05; Capacity:  64.00
+Median:	138.42
+---------
+--- Results for steps: 1500000 ---
+Total results:
+Avg:	140.15 ± 5.84;	Usage:  74.25; Capacity:  65.90
+Median:	140.82
+---------
+--- Results for steps: 1750000 ---
+Total results:
+Avg:	141.63 ± 4.32;	Usage:  73.60; Capacity:  68.03
+Median:	141.16
+---------
+--- Results for steps: 2000000 ---
+Total results:
+Avg:	141.09 ± 5.44;	Usage:  74.73; Capacity:  66.35
+Median:	140.82
+---------
+--- Results for steps: 2250000 ---
+Total results:
+Avg:	142.87 ± 5.74;	Usage:  74.72; Capacity:  68.16
+Median:	141.46
+---------
+--- Results for steps: 2500000 ---
+Total results:
+Avg:	141.29 ± 5.92;	Usage:  74.88; Capacity:  66.41
+Median:	141.60
+---------

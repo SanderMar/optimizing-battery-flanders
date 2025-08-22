@@ -1,0 +1,13 @@
+{
+  "training": {
+    "environment": {
+      "train_days": 14,
+      "usage_factor": 10,
+      "capacity_factor": 1
+    },
+    "model": {
+      "policy": "MlpPolicy",
+      "device": "cpu"
+    }
+  }
+}

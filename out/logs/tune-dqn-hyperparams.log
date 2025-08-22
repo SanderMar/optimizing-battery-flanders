@@ -1,0 +1,66 @@
+Top 1 trial:
+	Value: 148.80852986166116
+	Params:
+		net_arch: 2
+		gamma: 0.998861734711454
+		learning_rate: 2.6416183132728667e-05
+		exploration_fraction: 0.4343239298969282
+		exploration_final_eps: 0.04622968169917524
+		batch_size: 22
+		buffer_size: 769940
+		target_update_interval: 5583
+Top 2 trial:
+	Value: 150.4774038279464
+	Params:
+		net_arch: 2
+		gamma: 0.9993643336569575
+		learning_rate: 3.424351199841413e-05
+		exploration_fraction: 0.3867521612655304
+		exploration_final_eps: 0.053989192539419875
+		batch_size: 23
+		buffer_size: 320697
+		target_update_interval: 5729
+Top 3 trial:
+	Value: 150.6411888225018
+	Params:
+		net_arch: 2
+		gamma: 0.9997696664292136
+		learning_rate: 2.906634044328998e-05
+		exploration_fraction: 0.3827914476214397
+		exploration_final_eps: 0.053906568646380534
+		batch_size: 23
+		buffer_size: 351697
+		target_update_interval: 5607
+Top 4 trial:
+	Value: 152.78058095625272
+	Params:
+		net_arch: 2
+		gamma: 0.9878131026061291
+		learning_rate: 2.5416533884233808e-05
+		exploration_fraction: 0.47799420521560865
+		exploration_final_eps: 0.05310759851776021
+		batch_size: 21
+		buffer_size: 814565
+		target_update_interval: 2624
+Top 5 trial:
+	Value: 153.05575749004635
+	Params:
+		net_arch: 2
+		gamma: 0.9859795579896976
+		learning_rate: 1.577553514142144e-05
+		exploration_fraction: 0.43316980602518057
+		exploration_final_eps: 0.0539941109998491
+		batch_size: 23
+		buffer_size: 677348
+		target_update_interval: 5637
+
+Best parameters found:
+Value: 148.80852986166116
+net_arch: 2
+gamma: 0.998861734711454
+learning_rate: 2.6416183132728667e-05
+exploration_fraction: 0.4343239298969282
+exploration_final_eps: 0.04622968169917524
+batch_size: 22
+buffer_size: 769940
+target_update_interval: 5583

@@ -1,0 +1,105 @@
+--- Results for usage_00 ---
+Test environment results:
+Feb:	Avg total: 66.37 ± 4.22;	Usage: 44.42; Capacity: 21.95
+	Median:    65.18
+May:	Avg total: 36.27 ± 4.60;	Usage: 20.28; Capacity: 15.99
+	Median:    35.38
+Aug:	Avg total: 33.39 ± 5.23;	Usage: 12.42; Capacity: 20.97
+	Median:    34.00
+Nov:	Avg total: 57.45 ± 4.30;	Usage: 39.08; Capacity: 18.37
+	Median:    56.13
+---
+Total results:
+Avg:	193.48 ± 14.33;	Usage: 116.19; Capacity:  77.28
+Median:	191.08
+---------
+--- Results for usage_01 ---
+Test environment results:
+Feb:	Avg total: 65.65 ± 3.37;	Usage: 42.45; Capacity: 23.20
+	Median:    66.09
+May:	Avg total: 28.96 ± 1.98;	Usage: 12.50; Capacity: 16.46
+	Median:    28.63
+Aug:	Avg total: 25.54 ± 4.86;	Usage:  6.88; Capacity: 18.67
+	Median:    27.35
+Nov:	Avg total: 53.45 ± 4.00;	Usage: 35.68; Capacity: 17.77
+	Median:    52.14
+---
+Total results:
+Avg:	173.60 ± 9.50;	Usage:  97.50; Capacity:  76.09
+Median:	175.68
+---------
+--- Results for usage_05 ---
+Test environment results:
+Feb:	Avg total: 62.09 ± 1.01;	Usage: 40.18; Capacity: 21.91
+	Median:    62.12
+May:	Avg total: 25.38 ± 1.54;	Usage:  8.49; Capacity: 16.88
+	Median:    25.34
+Aug:	Avg total: 14.06 ± 1.63;	Usage: -3.08; Capacity: 17.14
+	Median:    14.16
+Nov:	Avg total: 51.08 ± 1.78;	Usage: 33.50; Capacity: 17.58
+	Median:    51.26
+---
+Total results:
+Avg:	152.60 ± 2.02;	Usage:  79.10; Capacity:  73.50
+Median:	152.85
+---------
+--- Results for usage_10 ---
+Test environment results:
+Feb:	Avg total: 63.33 ± 2.24;	Usage: 40.19; Capacity: 23.14
+	Median:    62.26
+May:	Avg total: 27.68 ± 3.12;	Usage:  9.29; Capacity: 18.39
+	Median:    27.58
+Aug:	Avg total: 14.21 ± 2.16;	Usage: -3.70; Capacity: 17.90
+	Median:    14.57
+Nov:	Avg total: 50.08 ± 2.11;	Usage: 33.00; Capacity: 17.08
+	Median:    50.19
+---
+Total results:
+Avg:	155.29 ± 6.04;	Usage:  78.79; Capacity:  76.51
+Median:	153.47
+---------
+--- Results for usage_15 ---
+Test environment results:
+Feb:	Avg total: 62.80 ± 2.29;	Usage: 39.88; Capacity: 22.92
+	Median:    61.34
+May:	Avg total: 26.31 ± 2.75;	Usage:  9.11; Capacity: 17.20
+	Median:    26.29
+Aug:	Avg total: 12.69 ± 2.47;	Usage: -4.97; Capacity: 17.66
+	Median:    12.16
+Nov:	Avg total: 50.54 ± 1.58;	Usage: 33.49; Capacity: 17.05
+	Median:    50.89
+---
+Total results:
+Avg:	152.35 ± 6.61;	Usage:  77.52; Capacity:  74.83
+Median:	150.20
+---------
+--- Results for usage_20 ---
+Test environment results:
+Feb:	Avg total: 67.10 ± 3.15;	Usage: 40.53; Capacity: 26.57
+	Median:    68.37
+May:	Avg total: 29.79 ± 3.60;	Usage:  8.83; Capacity: 20.95
+	Median:    29.48
+Aug:	Avg total: 12.91 ± 2.64;	Usage: -5.29; Capacity: 18.20
+	Median:    12.41
+Nov:	Avg total: 50.51 ± 2.11;	Usage: 33.05; Capacity: 17.46
+	Median:    50.70
+---
+Total results:
+Avg:	160.30 ± 6.35;	Usage:  77.11; Capacity:  83.19
+Median:	159.39
+---------
+--- Results for usage_25 ---
+Test environment results:
+Feb:	Avg total: 65.92 ± 2.68;	Usage: 40.16; Capacity: 25.76
+	Median:    65.91
+May:	Avg total: 28.29 ± 3.31;	Usage:  8.55; Capacity: 19.75
+	Median:    28.14
+Aug:	Avg total: 12.86 ± 2.81;	Usage: -4.32; Capacity: 17.18
+	Median:    12.56
+Nov:	Avg total: 49.91 ± 1.76;	Usage: 32.64; Capacity: 17.27
+	Median:    49.93
+---
+Total results:
+Avg:	156.99 ± 7.27;	Usage:  77.03; Capacity:  79.96
+Median:	157.97
+---------
